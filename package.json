@@ -1,0 +1,21 @@
+{
+  "name": "agent",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "2.4.13",
+    "@fqqz/biome-config": "^1.0.0",
+    "@types/bun": "^1.3.13"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "@google/genai": "^1.50.1",
+    "chalk": "^5.6.2",
+    "tree-cli": "^0.6.7",
+    "zod": "^4.3.4"
+  }
+}
